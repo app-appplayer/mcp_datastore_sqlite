@@ -1,0 +1,29 @@
+name: mcp_datastore_sqlite
+description: >
+  SQLite DbAdapter for mcp_datastore — drives the db.* verbs
+  (query / exec / tx) against a SQLite database via package:sqlite3.
+  Sibling adapter package; mcp_datastore core stays DB-client-free.
+version: 0.1.0
+homepage: https://app-appplayer.github.io/makemind
+repository: https://github.com/app-appplayer/mcp_datastore_sqlite
+issue_tracker: https://github.com/app-appplayer/mcp_datastore_sqlite/issues
+
+topics:
+  - mcp
+  - datastore
+  - sqlite
+  - database
+  - adapter
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  mcp_bundle: ^0.4.5
+  sqlite3: ^2.4.0
+  meta: ^1.15.0
+
+dev_dependencies:
+  mcp_datastore: ^0.1.0
+  lints: ^5.0.0
+  test: ^1.24.0
