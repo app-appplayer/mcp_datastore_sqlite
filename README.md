@@ -22,6 +22,12 @@ await tools.call('db.query', {'statement': 'SELECT * FROM t'});
 `db.tx` runs a batch of statements in a single transaction, rolling back on
 failure. Backed by `package:sqlite3`.
 
+## Learn more
+
+- **Samples** — runnable examples: [github.com/makemind-academy](https://github.com/makemind-academy)
+- **Lessons** — step-by-step courses: [academy.makemind.dev](https://academy.makemind.dev)
+- **Magazine** — articles and case studies: [makemind.dev](https://makemind.dev)
+
 ## License
 
 MIT.
